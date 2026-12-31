@@ -6,8 +6,8 @@ settings:
 
 dependencies:
   fast-fuzzy:
-    specifier: ^1.12.0
-    version: 1.12.0
+    specifier: ^1.12.1
+    version: 1.12.1
   loglevel:
     specifier: ^1.9.2
     version: 1.9.2
@@ -1421,8 +1421,8 @@ packages:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
     dev: true
 
-  /fast-fuzzy@1.12.0:
-    resolution: {integrity: sha512-sXxGgHS+ubYpsdLnvOvJ9w5GYYZrtL9mkosG3nfuD446ahvoWEsSKBP7ieGmWIKVLnaxRDgUJkZMdxRgA2Ni+Q==}
+  /fast-fuzzy@1.12.1:
+    resolution: {integrity: sha512-p+54a7o12Af8zctFFdXFHQJ+cM/gjNkWuX7zV8dWEFyhgIHuw9qTkuaxZFD5ZP6KvGccZ34ADgWYDcONcOIRlg==}
     dependencies:
       graphemesplit: 2.4.4
     dev: false
